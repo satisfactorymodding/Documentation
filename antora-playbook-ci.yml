@@ -18,6 +18,11 @@ content:
       edit_url: '{web_url}/blob/{refname}/{path}'
       start_path: docs
 
+    - url: https://github.com/gallianofabrizio93-jpg/ScriptNet-Docs.git
+      branches: main
+      edit_url: '{web_url}/blob/{refname}/{path}'
+      start_path: docs
+
     - url: https://github.com/Feyko/TweakIt.git
       branches: docs
       edit_url: '{web_url}/blob/{refname}/{path}'
