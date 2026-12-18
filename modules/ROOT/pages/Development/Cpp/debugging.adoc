@@ -21,6 +21,8 @@ In order for things to work without all the source code available you'll need to
 In Visual Studio, this can be handled in 
 `Debug > Options...` then under `Debugging > General` find the entry for "Require source files to exactly match the original version" and uncheck it. It's roughly halfway down the scrollable area.
 
+By default there is a 500 dll limit to be loaded by the debugger (the number currently loaded can be seen in the modules tab after attaching to a process); increase this with the registry key `HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager`, dword `DebuggerMaxModuleMsgs`, value 50000 (or whatever).
+
 == Launch Arguments
 
 Certain Unreal Engine launch arguments can be particularly useful when debugging.
