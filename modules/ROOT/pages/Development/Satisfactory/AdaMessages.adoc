@@ -907,7 +907,7 @@ Wwise event:        Play_MSG_Bioremediation
 Unreal AK Event:    Play_MSG_Bioremediation
 ----
 
-NOTE
+[NOTE]
 ====
 When we set the name in the Content Browser, Unreal fills out the `Wwise Name` under `Event Info`. It is the content of `Wwise Name` that has to be EXACTLY the same. Repeat this for every Wwise Play Event you want to use in an ADA message.
 
